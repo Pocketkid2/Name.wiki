@@ -11,6 +11,12 @@ Hold an item, and type `/name <string>` where `<string>` is the new name for the
 ### Clearing a custom item name
 Hold the named item, and type `/name`.
 
+## Permissions
+
+| Permission Node | Description | No-perms Default |
+| --------------- | ----------- | ---------------- |
+| `iname.command` | Lets you use /name | OPs Only |
+
 ## Todo:
 * Allow making names with colors
 * Allow making/editing lores
